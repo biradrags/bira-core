@@ -24,7 +24,7 @@ bira-rules-check = "bira_core.rules_check:main"
 
 [dependency-groups]
 dev = [
-    "pytest>=8",
+    "pytest>=8,<9.2",  # 9.2 + xdist 3.8.0 ломают loadgroup (pytest-xdist#1407); снять после релиза xdist
     "pytest-asyncio>=0.24",
     "ruff==0.17.6",
     "mypy>=1.11",
